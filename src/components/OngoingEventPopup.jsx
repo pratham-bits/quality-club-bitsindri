@@ -26,25 +26,29 @@ function isPopupActive(event) {
 
 export default function OngoingEventPopup({ event, onClose }) {
     const navigate = useNavigate();
+    const popupActive = isPopupActive(event);
 
     useEffect(() => {
+        if (!popupActive) return;
+
+        const previousOverflow = document.body.style.overflow;
+
         document.body.style.overflow = "hidden";
 
         return () => {
-            document.body.style.overflow = "";
+            document.body.style.overflow = previousOverflow;
         };
-    }, []);
+    }, [popupActive]);
 
-    if (!isPopupActive(event)) {
+    if (!popupActive) {
         return null;
     }
 
     const handleViewEvent = () => {
         onClose();
-
         navigate("/events");
 
-        setTimeout(() => {
+        window.setTimeout(() => {
             document
                 .getElementById("ongoing-events")
                 ?.scrollIntoView({
@@ -55,7 +59,10 @@ export default function OngoingEventPopup({ event, onClose }) {
     };
 
     return (
-        <div className="ongoing-popup-overlay" onClick={onClose}>
+        <div
+            className="ongoing-popup-overlay"
+            onClick={onClose}
+        >
             <div
                 className="ongoing-popup"
                 role="dialog"
