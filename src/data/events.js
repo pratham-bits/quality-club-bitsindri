@@ -1,24 +1,24 @@
 export const ongoingEvents = [
-  {
-    title: "Q-Edge Quiz",
-    popupstartDate: "2026-09-22",
-    popupendDate: "2026-10-01",
-    date: "1 October 2026",
-    registrationDeadline: "30 September 2026, 11:59 PM IST",
-    linkedin: "https://lnkd.in/p/dp3h2mEv",
-    registrationLink: "https://unstop.com/o/pxtgyY4?lb=QAr4IJeb&utm_medium=Share&utm_source=quizzes&utm_campaign=Hansam_1",
-    description:
-      "The Quality Club, Birsa Institute of Technology (BIT) Sindri, proudly presents Q-Edge Quiz, a nationwide quiz competition organized in association with Unstop. The quiz brings together General Aptitude and Quality Management Concepts, giving students an opportunity to test their knowledge, strengthen their understanding, and compete on a national platform.",
-    highlights: [
-      "Open to All Students – Students from across the country can participate.",
-      "Quiz Theme – General Aptitude and Quality Management Concepts.",
-      "Competition & Learning – A blend of knowledge, curiosity, and competitive spirit.",
-      "National Platform – Connecting students through a nationwide learning and competitive experience.",
-      "Powered by Unstop – Hosted in association with Unstop.",
-      "Registration Deadline – 30 September 2026, 11:59 PM IST.",
-    ],
-    images: "/images/events/ongoing/image-1.jpg",
-  },
+  // {
+  //   title: "Q-Edge Quiz",
+  //   popupstartDate: "2026-09-22",
+  //   popupendDate: "2026-10-01",
+  //   date: "1 October 2026",
+  //   registrationDeadline: "30 September 2026, 11:59 PM IST",
+  //   linkedin: "https://lnkd.in/p/dp3h2mEv",
+  //   registrationLink: "https://unstop.com/o/pxtgyY4?lb=QAr4IJeb&utm_medium=Share&utm_source=quizzes&utm_campaign=Hansam_1",
+  //   description:
+  //     "The Quality Club, Birsa Institute of Technology (BIT) Sindri, proudly presents Q-Edge Quiz, a nationwide quiz competition organized in association with Unstop. The quiz brings together General Aptitude and Quality Management Concepts, giving students an opportunity to test their knowledge, strengthen their understanding, and compete on a national platform.",
+  //   highlights: [
+  //     "Open to All Students – Students from across the country can participate.",
+  //     "Quiz Theme – General Aptitude and Quality Management Concepts.",
+  //     "Competition & Learning – A blend of knowledge, curiosity, and competitive spirit.",
+  //     "National Platform – Connecting students through a nationwide learning and competitive experience.",
+  //     "Powered by Unstop – Hosted in association with Unstop.",
+  //     "Registration Deadline – 30 September 2026, 11:59 PM IST.",
+  //   ],
+  //   images: "/images/events/ongoing/image-1.jpg",
+  // },
 ];
 
 
@@ -309,6 +309,27 @@ export const events = [
       "/images/events/event-9/image-1.jpg",
       "/images/events/event-9/image-2.jpg",
       "/images/events/event-9/image-3.jpg",
+    ],
+  },
+
+  {
+    title: "Q-Edge Quiz",
+    date: "1 October 2026",
+    linkedin: "https://lnkd.in/p/dp3h2mEv",
+    instagram: "https://www.instagram.com/p/Ddl_ed1yTfh/?utm_source=ig_web_copy_link&obrf=MzRlODBiNWFlZA==&srtk=MzRlODBiNWFlZA==",
+    images: ["/images/events/event-10/image-1.jpg"],
+
+    contentHeading: "Nationwide Quiz Competition",
+
+    description:
+      "The Quality Club, Birsa Institute of Technology (BIT) Sindri, proudly presented Q-Edge Quiz, a nationwide quiz competition organized in association with Unstop. The quiz brought together General Aptitude and Quality Management Concepts, giving students an opportunity to test their knowledge, strengthen their understanding, and compete on a national platform.",
+
+    highlights: [
+      "Organized by Quality Club, BIT Sindri.",
+      "Event Date – Successfully conducted on 1 October 2026 as a nationwide quiz competition.",
+      "650+ Registrations – Attracted over 650 registered students from across the country.",
+      "Quiz Topics – Covered General Aptitude and Quality Management Concepts.",
+      "Participation Certificates – Distributed certificates to participating students to recognize their involvement."
     ],
   },
 ];
