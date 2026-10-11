@@ -4401,3 +4401,137 @@ p {
     width: 100%;
   }
 }
+
+
+/* Q-Edge Quiz: Results & Winners */
+.event-results {
+  margin-top: 24px;
+  padding-top: 20px;
+  border-top: 1px solid var(--border-color, #e5e7eb);
+  width: 100%;
+}
+
+.event-results-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 14px;
+}
+
+.event-results-heading h4 {
+  margin: 0;
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: var(--text-primary, #17212b);
+}
+
+.event-results-heading>span {
+  padding: 5px 10px;
+  border-radius: 20px;
+  background: rgba(46, 196, 182, 0.13);
+  color: #15998d;
+  font-size: 0.7rem;
+  font-weight: 800;
+  letter-spacing: 0.8px;
+}
+
+.event-winners-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.event-winner-card {
+  min-width: 0;
+  padding: 14px 12px;
+  border: 1px solid var(--border-color, #e5e7eb);
+  border-radius: 12px;
+  background: var(--card-bg, #ffffff);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.event-winner-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.07);
+}
+
+.event-winner-card.rank-1 {
+  border-top: 3px solid #d6a32c;
+}
+
+.event-winner-card.rank-2 {
+  border-top: 3px solid #9ca3af;
+}
+
+.event-winner-card.rank-3 {
+  border-top: 3px solid #b87950;
+}
+
+.event-winner-rank {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 1.1rem;
+}
+
+.event-winner-rank span {
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: var(--text-secondary, #64748b);
+}
+
+.event-winner-card h5 {
+  margin: 0;
+  font-size: 0.95rem;
+  line-height: 1.4;
+  overflow-wrap: anywhere;
+  color: var(--text-primary, #17212b);
+}
+
+.event-winner-institution {
+  margin: 0;
+  font-size: 0.78rem;
+  line-height: 1.55;
+  overflow-wrap: anywhere;
+  color: var(--text-secondary, #64748b);
+}
+
+/* Responsive winner cards */
+@media (max-width: 560px) {
+  .event-winners-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .event-winner-card {
+    padding: 14px;
+  }
+
+  .event-winner-institution {
+    font-size: 0.82rem;
+  }
+}
+
+.event-results-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 5px 10px;
+  border-radius: 20px;
+  background: rgba(46, 196, 182, 0.13);
+  color: #15998d;
+  font-size: 0.7rem;
+  font-weight: 800;
+  letter-spacing: 0.8px;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.event-results-link:hover {
+  background: rgba(46, 196, 182, 0.24);
+  transform: translateY(-1px);
+}

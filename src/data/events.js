@@ -331,6 +331,25 @@ export const events = [
       "Quiz Topics – Covered General Aptitude and Quality Management Concepts.",
       "Participation Certificates – Distributed certificates to participating students to recognize their involvement."
     ],
+
+    winners: [
+      {
+        rank: 1,
+        name: "Mudit Khater",
+        institution:
+          "SRM Institute of Science and Technology (SRMIST), Kattankulathur, Chennai",
+      },
+      {
+        rank: 2,
+        name: "Pawan Kumar M T",
+        institution: "K S Institute of Technology",
+      },
+      {
+        rank: 3,
+        name: "Adarsh Kumar",
+        institution: "Indian Institute of Technology (IIT), Kanpur",
+      },
+    ],
   },
 ];
 

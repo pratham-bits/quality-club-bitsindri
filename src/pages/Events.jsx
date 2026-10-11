@@ -306,6 +306,52 @@ function PastEventCard({ event }) {
           ))}
         </ul>
 
+        {event.winners?.length > 0 && (
+          <section className="event-results">
+            <div className="event-results-heading">
+              <h4>Results &amp; Winners</h4>
+              <a
+                href="https://unstop.com/quiz/q-edge-quiz-birsa-institute-of-technology-bit-sindri-1758580/online-assessment/482457"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="event-results-link"
+                aria-label="View Q-Edge Quiz results on Unstop"
+              >TOP 3 <ExternalLink size={12} />
+              </a>
+            </div>
+
+            <div className="event-winners-grid">
+              {event.winners.map((winner) => (
+                <div
+                  className={`event-winner-card rank-${winner.rank}`}
+                  key={winner.rank}
+                >
+                  <div className="event-winner-rank">
+                    {winner.rank === 1
+                      ? "🥇"
+                      : winner.rank === 2
+                        ? "🥈"
+                        : "🥉"}
+                    <span>
+                      {winner.rank === 1
+                        ? "1st Place"
+                        : winner.rank === 2
+                          ? "2nd Place"
+                          : "3rd Place"}
+                    </span>
+                  </div>
+
+                  <h5>{winner.name}</h5>
+                  <p className="event-winner-institution">
+                    {winner.institution}
+                  </p>
+                </div>
+              ))}
+            </div>
+          </section>
+        )}
+
+
         {/* ==================================================
             EVENT ACTION ROW
             Date + LinkedIn
